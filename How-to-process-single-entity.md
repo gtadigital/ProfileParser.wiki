@@ -1,9 +1,9 @@
-## Dependencies:
+## Dependencies
 
 1. [Python3](https://www.python.org/download/releases/3.0/)
 2. Virtual Environment
 
-## How To Use:
+## How To Use
 
 * Clone the repository and go into the directory
 
@@ -52,6 +52,6 @@ OR
 $ python3 Parser1.0.py --sourcePath "your source path" --targetPath "your target path" --xslt "~/ProfileParser/Profiles/(Archival_Object, BuiltWorks, Digital_Object, Group, Person, Place)"
 ```
 
-## Output:
+## Output
 
 * Resulting XML files will be saved in the targetPath in folders of a maximum size of 8MB
