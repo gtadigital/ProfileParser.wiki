@@ -1,7 +1,6 @@
 ## Dependencies
 
 1. [Python3](https://www.python.org/download/releases/3.0/)
-2. Virtual Environment
 
 ## How To Use
 
