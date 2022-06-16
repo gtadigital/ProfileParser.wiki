@@ -18,7 +18,7 @@ $ git clone https://github.com/gtadigital/ProfileParser.git
 # Go into the repository
 $ cd ProfileParser
 ```
-* Install Virtual Environment
+* Create the Virtual Environment
 
 ```bash
 # Type the command
