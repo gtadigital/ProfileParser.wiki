@@ -1,6 +1,6 @@
 ## Dependencies
 
-* 3M Mapping tool to create the mapping file
+* [3M Mapping tool](https://m3.ethz.ch/3M/) to create the mapping file
 * Mapping files available [here](https://github.com/gtadigital/mapping)
 * Generator policy available [here](https://github.com/gtadigital/mapping/tree/main/generator_policy)
 * X3ML engine available [here](https://github.com/isl/x3ml/releases)
